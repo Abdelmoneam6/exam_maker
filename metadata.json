@@ -1,0 +1,5 @@
+{
+  "name": "ExamGenius AI",
+  "description": "Upload your school PDFs and instantly generate practice exams with Multiple Choice, True/False, and Essay questions using Gemini AI.",
+  "requestFramePermissions": []
+}
